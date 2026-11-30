@@ -22,7 +22,7 @@ The personal academic website and research portfolio of [**Arghyadip Chakraborty
 | Layer                  | Technologies                                                                                  |
 | :--------------------- | :-------------------------------------------------------------------------------------------- |
 | **Framework**          | [Astro 7](https://astro.build/)                                                               |
-| **Language**           | [TypeScript 5](https://www.typescriptlang.org/) (Strict mode)                                 |
+| **Language**           | [TypeScript 6](https://www.typescriptlang.org/) (Strict mode)                                 |
 | **Styling & Design**   | [Tailwind CSS v4](https://tailwindcss.com/)                                                   |
 | **Math Engine**        | [KaTeX](https://katex.org/) (via `remark-math`, `rehype-katex`, and `marked-katex-extension`) |
 | **Icons**              | [Astro Icon](https://www.astro-icon.dev/) (`academicons`, `fa6-brands`, `fa6-solid`)          |
